@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Aryan Gajbhare
 
-<!--
-**aryan3105/aryan3105** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+B.Tech CSE (AI/ML) student from Nagpur, Maharashtra, interested in building practical software and AI projects.
 
-Here are some ideas to get you started:
+## What I’m working on
+- Local AI and note-retrieval tools
+- Python backend projects
+- Debugging and developer utility tools
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured Projects
+- Notebook Local
+- Internship Fit Analyzer
+- Bug Trace Helper
+
+## Skills
+Python, FastAPI, React, JavaScript, Ollama, FAISS, LangChain, Git, HTML, CSS
+
+## Certifications
+- Simplilearn C++ Completion Certificate
+- Oracle Generative AI Certificate
+- Anthropic Claude with Vertex AI Certificate
+
+## Current Goal
+Looking for internship opportunities in AI/ML, Python backend, software development, and related engineering roles.
